@@ -1,0 +1,8 @@
+{
+  "case_id": "DEMO_DATA_VIZ_SYNTHETIC_01",
+  "task": "Profile concrete_demo.csv and render publication-ready colorblind-safe figures with standalone captions.",
+  "output_contract": {
+    "required_fields": ["case_id", "status", "executive_summary", "charts", "exported_figures", "sources", "uncertainties"],
+    "status": "answered|partial|abstained"
+  }
+}

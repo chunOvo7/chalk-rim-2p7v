@@ -1,0 +1,12 @@
+{
+  "case_id": "CASE_ID",
+  "status": "answered",
+  "scope_boundary": "Visualizations plotted directly from verified /input/ CSV/SQLite tables.",
+  "executive_summary": "",
+  "cleaning_rules": [],
+  "charts": [],
+  "exceptions": [],
+  "uncertainties": [],
+  "change_log": [],
+  "contract_fields": {}
+}

@@ -1,0 +1,5 @@
+# Reviewer Guide — `research-data-visualizer` (v3.1.0)
+
+1. **Smart Read-Only Profiling (`init`)**: Inspects 100% of `/input/` CSV/TSV/SQLite tables (`data-profile.json`, `corpus-digest.md`), excludes ID columns, detects grouping/repeated-`x`/high-dim numeric roles, and pre-fills 3-4 runnable publication starter chart specs (`viz-spec.starter.json`).
+2. **Publication Rendering & Edge-Case Resilience (`build`)**: Exports editable `.svg`, `.pdf`, 300-DPI `.png`, balanced `figure_composite.png`, 4-way grayscale/colorblind `accessibility_audit.png` & `accessibility-audit.json`, full-coverage `figure_data_summary.csv` (including heatmaps), `figure-captions.md`, and deterministic `plot_repro.py` while softly degrading repeated-`x`, `n=1`, and constant-column inputs with transparent warnings.
+3. **Independent Verification**: Emits `/app/output/verify_data_viz.py` (verifying asset SHA-256, SVG XML, CSV/JSON numeric parity, composite presence, and input immutability) and passes all `unittest` suites + 6 deterministic ablation probes (`benchmarks/run_ablation.py`).
